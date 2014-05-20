@@ -6,8 +6,11 @@ I'm currently working on several new filters for the next release of PhotoDemon:
    [complete]
 * Kuwahara (an antistrophic smoothing filter, similar to Mean but preserves edges) 
    [complete]
+* Glass Tiles (distortion effect that simulates looking at image through glass tiles)
+   [complete]
+
 
 In-work:
 
-* Glass Tiles
 * Lens Flare
+* Sunshine [similates a sun with adjustable size and # of rays]
