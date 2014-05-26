@@ -6,7 +6,7 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 * Metallic (a stylizing filter that simulates applying a metal sheen to image)
    [complete]
 
-* Kuwahara (an antistrophic smoothing filter, similar to Mean but preserves edges) 
+* Kuwahara (an antistrophic smoothing filter, similar to Mean but preserves edges)
    [complete]
 
 
