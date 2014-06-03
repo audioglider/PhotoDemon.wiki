@@ -15,4 +15,5 @@ In-work:
 * Lens Flare  
     [I have the effect working perfectly now but needs some code cleanup]
 
-* Sunshine [simulates a sun with adjustable size and # of rays]
+* Sunshine [simulates a sun with adjustable radius, # of rays and color]
+     [working well now, just needs code cleanup]
