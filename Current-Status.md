@@ -4,8 +4,6 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 
 - [x] **Kuwahara** (an antistrophic smoothing filter, similar to Mean but preserves edges)
 
-- [x] **Sunshine** (simulates a sun with adjustable radius, # of rays and color) 
-
 In-work:
 
 - [ ] **Lens Flare**  
