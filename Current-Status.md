@@ -1,19 +1,16 @@
 I'm currently working on several new filters for the next release of PhotoDemon:
 
-* Threshold (similar to Photoshop's tool but with multiple auto calculation modes)  
-   [complete except for histogram UI]
+- [x] **Metallic** (a stylizing filter that simulates applying a metal sheen to image)
 
-* Metallic (a stylizing filter that simulates applying a metal sheen to image)
-   [complete]
+- [x] **Kuwahara** (an antistrophic smoothing filter, similar to Mean but preserves edges)
 
-* Kuwahara (an antistrophic smoothing filter, similar to Mean but preserves edges)
-   [complete]
-
+- [x] **Sunshine** (simulates a sun with adjustable radius, # of rays and color) 
 
 In-work:
 
-* Lens Flare  
+- [ ] **Lens Flare**  
     [I have the effect working perfectly now but needs some code cleanup]
 
-* Sunshine [simulates a sun with adjustable radius, # of rays and color]
-     [working well now, just needs code cleanup]
+- [ ] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
+   [complete except for histogram UI]
+
