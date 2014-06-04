@@ -14,3 +14,7 @@ In-work:
 - [ ] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
    [complete except for histogram UI]
 
+Next on to-do list:
+
+- [ ] Soft Portrait
+- [ ] Auto Adjustments (contrast, color level, color enhance)
