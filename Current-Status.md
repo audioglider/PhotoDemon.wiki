@@ -18,4 +18,3 @@ Next on to-do list:
 - [ ] **Auto Adjustments:**
       - [ ] Contrast
       - [ ] Color Enhance
-      - [ ] White Balance
