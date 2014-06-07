@@ -18,3 +18,5 @@ Next on to-do list:
 - [ ] **Auto Adjustments:**
       - [ ] Contrast
       - [ ] Color Enhance
+
+*(Tanner's comment 07 June: this link has an excellent analysis of Photoshop's various "Auto..." algorithms.  http://www.creativepro.com/article/out-of-gamut-don-t-underestimate-photoshop-s-auto-color.  It's been a big help in reverse-engineering Auto Levels - thought I'd mention it in case it was helpful.)*
