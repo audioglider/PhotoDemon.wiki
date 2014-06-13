@@ -4,8 +4,6 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 
 - [x] **Kuwahara** (an antistrophic smoothing filter, similar to Mean but preserves edges)
 
-- [x] **Lens Flare** 
-
 In-work:
 
 - [ ] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
