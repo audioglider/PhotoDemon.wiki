@@ -3,8 +3,9 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 - [x] **Metallic** (a stylizing filter that simulates applying a metal sheen to image)
 
 - [x] **Kuwahara** (an antistrophic smoothing filter, similar to Mean but preserves edges)
+      [currently working fine, but I want to add some improvements and tweaks before releasing]
 
-- [x] Improve Color Balance tool [currently complete, upload this week]
+- [x] **Improve Color Balance tool** [currently complete, upload this week]
 
 In-work:
 
