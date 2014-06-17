@@ -19,7 +19,7 @@ Next on to-do list:
 - [ ] **Soft Portrait**
 - [ ] **Auto Adjustments:**
       - [ ] Auto Contrast
-      - [ ] Auto Color
+      - [ ] Auto Color Enhance
       - [ ] Auto Tone
 - [ ] **Retinex** (like the GIMP tool)
 
