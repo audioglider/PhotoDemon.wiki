@@ -5,8 +5,6 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 - [x] **Kuwahara** (an antistrophic smoothing filter, similar to Mean but preserves edges)
       [currently working fine, but I want to add some improvements and tweaks before releasing]
 
-- [x] **Improve Color Balance tool** [currently complete, upload this week]
-
 In-work:
 
 - [ ] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
