@@ -7,8 +7,8 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 
 In-work:
 
-- [ ] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
-      [need to fix some of the auto calc algorithms]
+- [x] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
+      [working except for hysteresis mode, may release with mode disabled for now]
 
 Next on to-do list:
 
