@@ -3,7 +3,7 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 - [x] **Metallic** (a stylizing filter that simulates applying a metal sheen to image)
 
 - [x] **Kuwahara** (an antistrophic smoothing filter, similar to Mean but preserves edges)
-      [currently working fine, but I want to add some improvements and tweaks before releasing]
+      [basic method currently working fine, but stuck on modified version which allows for adjustable # of    segments]
 
 In-work:
 
