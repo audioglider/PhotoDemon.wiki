@@ -19,8 +19,9 @@ Next on to-do list:
 - [ ] **Soft Portrait**
 - [ ] **Auto Adjustments:**
       - [ ] Auto Contrast
-      - [ ] Auto Color Enhance
+      - [x] Auto Color Enhance (complete)
       - [ ] Auto Tone
+      - [ ] Auto Temperature (maybe?)
 - [ ] **Retinex** (like the GIMP tool)
 
 *(Tanner's comment 07 June: this link has an excellent analysis of Photoshop's various "Auto..." algorithms.  http://www.creativepro.com/article/out-of-gamut-don-t-underestimate-photoshop-s-auto-color.  It's been a big help in reverse-engineering Auto Levels - thought I'd mention it in case it was helpful.)*
