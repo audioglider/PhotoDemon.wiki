@@ -5,6 +5,8 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 - [x] **Kuwahara** (an antistrophic smoothing filter, similar to Mean but preserves edges)
       [basic method currently working fine, but stuck on modified version which allows for adjustable # of    segments]
 
+      [Kuwahara dialog preview](http://postimg.org/image/sx1ce599f/) (regular version)
+
 In-work:
 
 - [x] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
