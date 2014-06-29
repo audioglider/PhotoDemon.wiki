@@ -18,7 +18,7 @@ Next on to-do list:
 
 - [ ] **Soft Portrait**
 - [ ] **Auto Adjustments:**
-      - [ ] Auto Contrast
+      - [x] Auto Contrast (complete)
       - [x] Auto Color Enhance (complete)
       - [ ] Auto Tone
       - [ ] Auto Temperature (maybe?)
