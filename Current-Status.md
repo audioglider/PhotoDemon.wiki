@@ -1,7 +1,7 @@
 I'm currently working on several new filters for the next release of PhotoDemon:
 
 - [x] **Metallic** (a stylizing filter that simulates applying a metal sheen to image)
-        (This is complete but I'm I've decided to abandon because I didn't really find the result useful)
+        (This is complete but I've decided to abandon it because I didn't really find the result useful)
 
 In-work:
 
