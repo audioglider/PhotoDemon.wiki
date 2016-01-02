@@ -2,15 +2,15 @@ I'm currently working on several new filters for the next release of PhotoDemon:
 
 In-work:
 
-- [x] **Threshold** (similar to Photoshop's tool but with multiple auto calculation modes)  
-      [working except for hysteresis mode, I will include it regardless before the next release]
-
+- [x] **Threshold** (similar to Photoshop's tool but with multiple auto calculation methods)  
       [Threshold dialog preview](http://postimg.org/image/x23fgf237/)
+
+- [ ] **Match Colors**
+- [ ] **Retinex** (like the GIMP tool)
 
 Next on to-do list:
 
 - [ ] **Posterize**
-- [ ] **Retinex** (like the GIMP tool)
 - [ ] An improved version of Stained Glass filter
 - [ ] Who knows?
 
