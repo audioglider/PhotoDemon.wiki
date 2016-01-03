@@ -10,7 +10,6 @@ In-work:
 
 Next on to-do list:
 
-- [ ] **Posterize**
 - [ ] An improved version of Stained Glass filter
 - [ ] Who knows?
 
